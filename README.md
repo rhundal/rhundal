@@ -1,7 +1,8 @@
 
 <em>✏️ Full Stack Developer | Java | MERN | Automation Testing </em>
 
-## LeetCode dashboard
+## LeetCode dashboard 
+#### [![LeetCode](https://img.shields.io/badge/LeetCode-rhundal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rhundal/)
 
 <!-- <div align="center">
 <a href="https://leetcode.com/rhundal/"><img src="https://leetcard.jacoblin.cool/rhundal?theme=dark&font=Baloo&ext=activity" alt="rhundal LeetCode dashboard with total, easy, medium, hard and activity" width="100%"></a>
