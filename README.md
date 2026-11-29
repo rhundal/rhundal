@@ -12,19 +12,18 @@ The sky above is the sky over United States right now. The garden grows with my 
 
 <a href="https://github.com/rhundal">GitHub</a>
 
+<a href="https://github.com/rhundal/context-api-to-do"><picture>
+
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=0&r=context-api-to-do&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=0&r=context-api-to-do&mode=dark&v=2026-11-11" width="100%" alt="context-api-to-do: Lab_10_3" />
+</picture></a>
 <a href="https://github.com/rhundal/dynamic-routing"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=1&r=dynamic-routing&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=1&r=dynamic-routing&mode=dark&v=2026-11-11" width="100%" alt="dynamic-routing: Lab 10_4 - A Blog with posts utilizing dynamic routing for navigation" />
-</picture>
-</a>
-
-<a href="https://github.com/rhundal/context-api-to-do"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=2&r=context-api-to-do&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=2&r=context-api-to-do&mode=dark&v=2026-11-11" width="100%" alt="context-api-to-do: A React + TypeScript to-do app using the Context API" />
-</picture>
-</a>
+</picture></a>
 
 <a href="https://github.com/rhundal/lab_9_2"><picture>
+
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=3&r=lab_9_2&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=3&r=lab_9_2&mode=dark&v=2026-11-11" width="100%" alt="lab_9_2: Lab 9_2" />
 </picture>
