@@ -13,51 +13,51 @@ The sky above is the sky over United States right now. The garden grows with my 
 <a href="https://github.com/rhundal">GitHub</a>
 <a href="https://github.com/rhundal/context-api-to-do"><picture>
 
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=0&r=context-api-to-do&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=0&r=context-api-to-do&mode=dark&v=2026-11-11" width="100%" alt="context-api-to-do: Lab_10_3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=0&r=context-api-to-do&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=0&r=context-api-to-do&mode=dark&v=2026-11-29" width="100%" alt="context-api-to-do: Lab_10_3" />
 </picture></a>
 <a href="https://github.com/rhundal/dynamic-routing"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=1&r=dynamic-routing&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=1&r=dynamic-routing&mode=dark&v=2026-11-11" width="100%" alt="dynamic-routing: Lab 10_4 - A Blog with posts utilizing dynamic routing for navigation" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=1&r=dynamic-routing&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=1&r=dynamic-routing&mode=dark&v=2026-11-29" width="100%" alt="dynamic-routing: Lab 10_4 - A Blog with posts utilizing dynamic routing for navigation" />
 </picture></a>
 <a href="https://github.com/rhundal/lab_9_2"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=3&r=lab_9_2&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=3&r=lab_9_2&mode=dark&v=2026-11-11" width="100%" alt="lab_9_2: Lab 9_2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=3&r=lab_9_2&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=3&r=lab_9_2&mode=dark&v=2026-11-29" width="100%" alt="lab_9_2: Lab 9_2" />
 </picture>
 </a>
 <a href="https://github.com/rhundal/lab_9_1">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=4&r=lab_9_1&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=4&r=lab_9_1&mode=dark&v=2026-11-11" width="100%" alt="lab_9_1: Lab 9_1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=4&r=lab_9_1&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=4&r=lab_9_1&mode=dark&v=2026-11-29" width="100%" alt="lab_9_1: Lab 9_1" />
 </picture>
 </a>
 <a href="https://github.com/rhundal/ps-lab-6-2-promises-and-error-handling">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=5&r=ps-lab-6-2-promises-and-error-handling&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=5&r=ps-lab-6-2-promises-and-error-handling&mode=dark&v=2026-11-11" width="100%" alt="ps-lab-6-2-promises-and-error-handling: Lab 6.2 - Promises and error handling" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=5&r=ps-lab-6-2-promises-and-error-handling&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=5&r=ps-lab-6-2-promises-and-error-handling&mode=dark&v=2026-11-29" width="100%" alt="ps-lab-6-2-promises-and-error-handling: Lab 6.2 - Promises and error handling" />
 </picture>
 </a>
 <a href="https://github.com/rhundal/ps-lab-6.1-ts-and-oop">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=6&r=ps-lab-6.1-ts-and-oop&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=6&r=ps-lab-6.1-ts-and-oop&mode=dark&v=2026-11-11" width="100%" alt="ps-lab-6.1-ts-and-oop: Lab 6.1 - TypeScript and OOP" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=6&r=ps-lab-6.1-ts-and-oop&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=6&r=ps-lab-6.1-ts-and-oop&mode=dark&v=2026-11-29" width="100%" alt="ps-lab-6.1-ts-and-oop: Lab 6.1 - TypeScript and OOP" />
 </picture>
 </a>
 <a href="https://github.com/rhundal/ps-lab-3.3-frontend-mentor-challenges-tailwind-and-bootstrap">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=7&r=ps-lab-3.3-frontend-mentor-challenges-tailwind-and-bootstrap&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=7&r=ps-lab-3.3-frontend-mentor-challenges-tailwind-and-bootstrap&mode=dark&v=2026-11-11" width="100%" alt="ps-lab-3.3-frontend-mentor-challenges-tailwind-and-bootstrap: Lab 3.3 - Frontend Mentor challenges with Tailwind and Bootstrap" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=7&r=ps-lab-3.3-frontend-mentor-challenges-tailwind-and-bootstrap&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=7&r=ps-lab-3.3-frontend-mentor-challenges-tailwind-and-bootstrap&mode=dark&v=2026-11-29" width="100%" alt="ps-lab-3.3-frontend-mentor-challenges-tailwind-and-bootstrap: Lab 3.3 - Frontend Mentor challenges with Tailwind and Bootstrap" />
 </picture>
 </a>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/garden-stack?username=rhundal&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/garden-stack?username=rhundal&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, CSS, HTML, JavaScript" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/garden-stack?username=rhundal&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/garden-stack?username=rhundal&mode=dark&v=2026-11-29" width="100%" alt="Languages: TypeScript, CSS, HTML, JavaScript" />
 </picture>
 <br />
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/garden-log?username=rhundal&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/garden-log?username=rhundal&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/garden-log?username=rhundal&mode=light&v=2026-11-29" />
+  <img src="https://www.gitskins.com/api/section/garden-log?username=rhundal&mode=dark&v=2026-11-29" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
 <sub>Living Scene · the sky follows the real weather · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rhundal">GitSkins</a></sub>
