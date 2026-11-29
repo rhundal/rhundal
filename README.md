@@ -1,7 +1,7 @@
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rhundal"><picture>
 
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/scene-sky?username=rhundal&mode=light&v=2026-11-29" />
-  <img src="https://www.gitskins.com/api/section/scene-sky?username=rhundal&mode=dark&v=2026-11-11" width="100%" alt="The view from United States right now" />
+  <img src="https://www.gitskins.com/api/section/scene-sky?username=rhundal&mode=dark&v=2026-11-29" width="100%" alt="The view from United States right now" />
 </picture></a>
 
 ### Rajdeep Hundal
