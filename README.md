@@ -7,18 +7,20 @@
 <a href="https://leetcode.com/rhundal/"><img src="https://leetcard.jacoblin.cool/rhundal?theme=dark&font=Baloo&ext=activity" alt="rhundal LeetCode dashboard with total, easy, medium, hard and activity" width="100%"></a>
 </div> -->
 <!-- LEETCODE:START -->
-| Solved | Problem |
-|---|---|
-| 2026-08-07 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) |
-| 2026-08-05 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) |
-| 2026-08-05 | [Reverse String](https://leetcode.com/problems/reverse-string/) |
-| 2026-08-05 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) |
-| 2026-08-04 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) |
-| 2026-08-04 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
-| 2026-07-31 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) |
-| 2026-07-31 | [Two Sum](https://leetcode.com/problems/two-sum/) |
-| 2026-02-04 | [Missing Number](https://leetcode.com/problems/missing-number/) |
-| 2026-02-04 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) |
+**Global rank:** #3,453,101
+
+| Solved | Problem | Difficulty |
+|---|---|---|
+| 2026-08-07 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 Medium |
+| 2026-08-05 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | 🟢 Easy |
+| 2026-08-05 | [Reverse String](https://leetcode.com/problems/reverse-string/) | 🟢 Easy |
+| 2026-08-05 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | 🟡 Medium |
+| 2026-08-04 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy |
+| 2026-08-04 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | 🟡 Medium |
+| 2026-07-31 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy |
+| 2026-07-31 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy |
+| 2026-02-04 | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy |
+| 2026-02-04 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | 🟢 Easy |
 <!-- LEETCODE:END -->
 
 <!-- <div align="center">
