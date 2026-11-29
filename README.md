@@ -33,5 +33,3 @@
   <img src="https://komarev.com/ghpvc/?username=rhundal&label=PROFILE%20VIEWS&color=9d7cff&style=for-the-badge" alt="Profile views">
   <p><i><em>✏️ I am a Software Developer with additional expertise in Automation Testing and Project Management. </em></i></p>
 </div>
-
-<p align="center"><sub>Rajdeep Hundal · <a href="https://www.gitskins.com/readme-generator?template=community-yashzz-tcfw">Yashzz</a> template by <a href="https://www.gitskins.com/creators/Yashzz26">@Yashzz26</a></sub></p>
