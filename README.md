@@ -11,7 +11,6 @@
 The sky above is the sky over United States right now. The garden grows with my contributions: one plant a week, taller when I ship more.
 
 <a href="https://github.com/rhundal">GitHub</a>
-
 <a href="https://github.com/rhundal/context-api-to-do"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/page-work?username=rhundal&i=0&r=context-api-to-do&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/page-work?username=rhundal&i=0&r=context-api-to-do&mode=dark&v=2026-11-11" width="100%" alt="context-api-to-do: Lab_10_3" />
