@@ -67,22 +67,20 @@ The sky above is the sky over United States right now. The garden grows with my 
 #### [![LeetCode](https://img.shields.io/badge/LeetCode-rhundal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rhundal/)
 
 <!-- LEETCODE:START -->
+**Global rank:** #3,454,098
 
-**Global rank:** #3,453,101
-
-| Solved     | Problem                                                                                               | Difficulty |
-| ---------- | ----------------------------------------------------------------------------------------------------- | ---------- |
-| 2026-08-07 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/)                 | 🟡 Medium  |
-| 2026-08-05 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/)                 | 🟢 Easy    |
-| 2026-08-05 | [Reverse String](https://leetcode.com/problems/reverse-string/)                                       | 🟢 Easy    |
-| 2026-08-05 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/)                     | 🟡 Medium  |
-| 2026-08-04 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)                                   | 🟢 Easy    |
-| 2026-08-04 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | 🟡 Medium  |
-| 2026-07-31 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)                                   | 🟢 Easy    |
-| 2026-07-31 | [Two Sum](https://leetcode.com/problems/two-sum/)                                                     | 🟢 Easy    |
-| 2026-02-04 | [Missing Number](https://leetcode.com/problems/missing-number/)                                       | 🟢 Easy    |
-| 2026-02-04 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/)   | 🟢 Easy    |
-
+| Solved | Problem | Difficulty |
+|---|---|---|
+| 2026-08-07 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 Medium |
+| 2026-08-05 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | 🟢 Easy |
+| 2026-08-05 | [Reverse String](https://leetcode.com/problems/reverse-string/) | 🟢 Easy |
+| 2026-08-05 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | 🟡 Medium |
+| 2026-08-04 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy |
+| 2026-08-04 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | 🟡 Medium |
+| 2026-07-31 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy |
+| 2026-07-31 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy |
+| 2026-02-04 | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy |
+| 2026-02-04 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | 🟢 Easy |
 <!-- LEETCODE:END -->
 
  <div align="center">
