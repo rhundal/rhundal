@@ -3,10 +3,11 @@
 
 ## LeetCode dashboard
 
-<div align="center">
+<!-- <div align="center">
 <a href="https://leetcode.com/rhundal/"><img src="https://leetcard.jacoblin.cool/rhundal?theme=dark&font=Baloo&ext=activity" alt="rhundal LeetCode dashboard with total, easy, medium, hard and activity" width="100%"></a>
-</div>
-
+</div> -->
+<!-- LEETCODE:START -->
+<!-- LEETCODE:END -->
 
 <!-- <div align="center">
   <a href="https://github.com/rhundal"><img src="https://img.shields.io/badge/GitHub-rhundal-9d7cff?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
