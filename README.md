@@ -67,7 +67,7 @@ The sky above is the sky over United States right now. The garden grows with my 
 #### [![LeetCode](https://img.shields.io/badge/LeetCode-rhundal-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rhundal/)
 
 <!-- LEETCODE:START -->
-**Global rank:** #3,456,776
+**Global rank:** #3,458,268
 
 | Solved | Problem | Difficulty |
 |---|---|---|
